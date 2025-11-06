@@ -1,6 +1,0 @@
-@Training_ML_Model_HostAddress = http://localhost:5230
-
-GET {{Training_ML_Model_HostAddress}}/weatherforecast/
-Accept: application/json
-
-###
